@@ -1,3 +1,6 @@
 [submodule "src"]
 	path = src
 	url = https://github.com/martinwelgraven/hsl3.git
+[submodule "hsl3"]
+	path = hsl3
+	url = https://github.com/martinwelgraven/hsl3.git
